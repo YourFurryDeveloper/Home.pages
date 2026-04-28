@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>home.pages</title>
+        <link rel="stylesheet" href="styles_myo.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.34.0/min/vs/loader.js"></script>
+        <script src="editor.js"></script>
+    </head>
+
+    <body onload=>
+        <div id="header">
+            <h1>home.pages</h1>
+            <h3>Create A Tile</h3>
+            <div id="navbar">
+                <a href="index.html"><button>Home</button></a>
+                <a href=""><button>What's This?</button></a>
+                <a href="myo.html"><button>Make Your Own!</button></a>
+            </div>
+        </div>
+
+        <div id="main">
+            <div id="txteditor"></div>
+            <div id="previewTileContainer">
+                <div class="siteTile">
+                    <iframe src="javascript:''" name="previewarea" id="previewarea" class="siteFrame" src="https://example.com"></iframe>
+                    <div class="siteInfo">
+                        <p class="siteName">Example Site</p>
+                        <p class="siteLink">https://example.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

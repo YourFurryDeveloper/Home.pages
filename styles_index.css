@@ -1,0 +1,92 @@
+html {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #008689;
+}
+
+
+h1 {
+    color: #8EC582;
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+h3 {
+    color: white;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#navbar button {
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 35px;
+    border: 2px outset;
+    background-color: #3FB0DA;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#navbar button:active {
+    border: 2px inset;
+}
+
+#main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 30px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.siteTile {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: 4 / 5 !important;
+    border: 3px outset;
+    width: 400px;
+    box-sizing: border-box;
+    margin-bottom: 70px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.siteTile:hover {
+    transform: scale(105%);
+}
+
+.siteFrame {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid;
+}
+
+.siteInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex: 1;
+    background-color: #8EC582;
+}
+
+.siteName {
+    margin-bottom: 5px;
+    margin-top: 0px;
+}
+
+.siteLink {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 15px;
+}
